@@ -16,3 +16,4 @@
 | Annotations | Java 9 | Enhanced @Deprecated | To provide more information about deprecated API and also provide a Tool to analyze an application’s static usage of deprecated APIs. They have added two methods to this Deprecated interface: forRemoval and since to serve this information. |
 | HTTP 2 Client | Java 9 | HTTP 2 Client | |
 | Multi-Resolution Image API | Java 9 | Multi-Resolution Image API | |
+| Local-Variable Type Inference | Java 10 | | |
